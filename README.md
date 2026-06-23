@@ -33,6 +33,7 @@ Data analyst who turns raw, messy data into decisions people actually use. I wor
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 **Tools**
 
@@ -65,32 +66,32 @@ Data analyst who turns raw, messy data into decisions people actually use. I wor
 
 ## 🚀 Projects
 
+### 🛒 E-Commerce Sales & Customer Analytics
+End-to-end sales analytics on 500k+ UK transactions (£8.9M revenue, 4,338 customers). Built RFM segmentation, identified 65.6% repeat customer rate, and developed 3-month revenue forecast with Tableau dashboard.
+
+`Python` `Pandas` `SQL` `Scikit-learn` `Tableau` → [View repo](https://github.com/Harshiniradha/Ecommerce-Analytics)
+
+---
+
+### 🏏 IPL Data Analysis — 17 Seasons EDA
+Analysed ball-by-ball IPL delivery data across 17 seasons. Key finding: toss-winning teams choosing to chase win 68% of matches. V Kohli leads all-time scoring with ~8,000 runs. Eden Gardens is the highest scoring venue.
+
+`Python` `Pandas` `Matplotlib` `Seaborn` → [View repo](https://github.com/Harshiniradha/IPL-Data-Analysis)
+
+---
+
 ### 🔐 Zero Trust Identity Verification using Biometric Behavior
-A security system built on the "never trust, always verify" principle. Continuously verifies user identity by analysing behavioural biometrics — keystroke dynamics, mouse movement patterns, and interaction timing — using ML models to detect anomalies in real time.
+Security system built on "never trust, always verify." Continuously verifies user identity by analysing behavioural biometrics — keystroke dynamics and mouse movement — using ML anomaly detection in real time.
 
-`Python` `Machine Learning` `Biometric Analysis` `Security` → [View repo](https://github.com/Harshiniradha/Zero-trust-identity-verification-using-biometric-behavior)
-
----
-
-### 🛒 E-commerce Sales Dashboard *(coming soon)*
-End-to-end sales analysis pipeline on 100k+ transaction records. Identifying revenue patterns and seasonal churn with an interactive Power BI dashboard.
-
-`Python` `SQL` `Power BI` `Pandas`
-
----
-
-### 🔮 Customer Churn Prediction *(coming soon)*
-Logistic regression + random forest model on telecom customer data. 87% accuracy with full feature importance analysis and a runnable scoring script.
-
-`Scikit-learn` `Python` `ML` `EDA`
+`Python` `Machine Learning` `Anomaly Detection` `Biometric Analysis` → [View repo](https://github.com/Harshiniradha/Zero-trust-identity-verification-using-biometric-behavior)
 
 ---
 
 ## 🌱 Currently working on
 
 - 📈 Deepening into **time-series forecasting** — learning Prophet and LSTM for demand prediction
-- 🔧 Building a **personal analytics portfolio site** — live dashboards with the code alongside, not just repo links
-- 🔐 Writing up the **biometric behavior project** with full documentation and results
+- 🔧 Building a **Customer Churn Prediction** ML model — Logistic Regression + Random Forest
+- 📊 Adding a **SQL Business Analysis** project to the portfolio
 
 ---
 
@@ -102,13 +103,21 @@ Outside of work I follow cricket statistics too closely, and I believe a well-la
 
 ---
 
+## 🎓 Certifications
+
+- 🏅 **Microsoft Certified: Power BI Data Analyst Associate** (2026, Active)
+- 🏅 **Data Analytics with Generative AI** — Coursera / DeepLearning.AI (2025)
+- 🏅 **Basic Data Processing and Visualization** — Coursera (2025)
+
+---
+
 ## 📬 Let's connect
 
 If you're working on something interesting or have a data problem you're stuck on — reach out.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshini-r-b9558a336?)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshiniradhakrishnan25@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshini-r-b9558a336)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshiniradhakrishnan25@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harshiniradha)
 
 ---
 
